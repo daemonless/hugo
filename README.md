@@ -18,14 +18,8 @@ Fast and flexible static site generator — builds your entire site at creation 
 | **Source** | [https://github.com/gohugoio/hugo](https://github.com/gohugoio/hugo) |
 | **Website** | [https://gohugo.io/](https://gohugo.io/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -113,6 +107,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Hugo** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install hugo
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -159,6 +161,13 @@ Open `http://<server>:1313` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `1313` | TCP | Dev Server Port |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
