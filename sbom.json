@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-05T22:30:38Z",
+  "generated": "2026-12-08T10:42:46Z",
   "image": "hugo",
   "tags": {
     "latest": {
-      "app_version": "v0.171.1",
+      "app_version": "v0.171.2",
       "arch": "amd64",
-      "generated": "2026-12-05T22:29:44Z",
+      "generated": "2026-12-08T10:41:54Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -352,7 +352,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -496,7 +496,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -776,7 +776,7 @@
           {
             "name": "github.com/gohugoio/hugo",
             "purl": "",
-            "version": "v0.171.1-0.20261205145805-006b48155af4+dirty"
+            "version": "v0.171.2-0.20261207164455-42c26b4d674f+dirty"
           },
           {
             "name": "github.com/gohugoio/hugo-goldmark-extensions/extras",
