@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T20:01:07Z",
+  "generated": "2026-12-11T17:26:46Z",
   "image": "hugo",
   "tags": {
     "latest": {
@@ -1863,9 +1863,9 @@
       }
     },
     "pkg": {
-      "app_version": "0.167.0_4_1",
+      "app_version": "0.167.0_5_1",
       "arch": "amd64",
-      "generated": "2026-12-03T09:51:36Z",
+      "generated": "2026-12-11T17:25:53Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1930,7 +1930,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2049,7 +2049,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2070,7 +2070,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2190,7 +2190,7 @@
               "APACHE20"
             ],
             "name": "gohugo",
-            "version": "0.167.0_4,1"
+            "version": "0.167.0_5,1"
           },
           {
             "licenses": [
@@ -2242,7 +2242,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -2407,7 +2407,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
