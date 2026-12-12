@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11T17:26:46Z",
+  "generated": "2026-12-12T10:42:59Z",
   "image": "hugo",
   "tags": {
     "latest": {
-      "app_version": "v0.172.0",
+      "app_version": "v0.172.1",
       "arch": "amd64",
-      "generated": "2026-12-08T20:00:24Z",
+      "generated": "2026-12-12T10:42:15Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -266,7 +266,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -776,7 +776,7 @@
           {
             "name": "github.com/gohugoio/hugo",
             "purl": "",
-            "version": "v0.171.3-0.20261208172010-86b371b00c93+dirty"
+            "version": "v0.172.1-0.20261211153354-77f0acdca6d0+dirty"
           },
           {
             "name": "github.com/gohugoio/hugo-goldmark-extensions/extras",
@@ -1056,7 +1056,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           }
         ],
         "java": [],
@@ -1709,7 +1709,7 @@
           {
             "name": "sass",
             "purl": "",
-            "version": "1.108.2"
+            "version": "1.109.0"
           },
           {
             "name": "semver",
