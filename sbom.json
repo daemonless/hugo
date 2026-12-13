@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-12T10:42:59Z",
+  "generated": "2026-12-13T11:25:45Z",
   "image": "hugo",
   "tags": {
     "latest": {
-      "app_version": "v0.172.1",
+      "app_version": "v0.172.2",
       "arch": "amd64",
-      "generated": "2026-12-12T10:42:15Z",
+      "generated": "2026-12-13T11:24:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -776,7 +776,7 @@
           {
             "name": "github.com/gohugoio/hugo",
             "purl": "",
-            "version": "v0.172.1-0.20261211153354-77f0acdca6d0+dirty"
+            "version": "v0.172.2-0.20261212162351-59a415c0330e+dirty"
           },
           {
             "name": "github.com/gohugoio/hugo-goldmark-extensions/extras",
