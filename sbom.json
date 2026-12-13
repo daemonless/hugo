@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T11:25:45Z",
+  "generated": "2026-12-13T22:53:25Z",
   "image": "hugo",
   "tags": {
     "latest": {
@@ -3750,9 +3750,9 @@
       }
     },
     "pkg-latest": {
-      "app_version": "0.168.0_3_1",
+      "app_version": "0.168.0_4_1",
       "arch": "amd64",
-      "generated": "2026-12-01T09:15:29Z",
+      "generated": "2026-12-13T22:52:49Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3817,7 +3817,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -3936,7 +3936,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -3957,7 +3957,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -4077,7 +4077,7 @@
               "APACHE20"
             ],
             "name": "gohugo",
-            "version": "0.168.0_3,1"
+            "version": "0.168.0_4,1"
           },
           {
             "licenses": [
@@ -4130,7 +4130,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -4232,7 +4232,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -4246,7 +4246,7 @@
               "MIT"
             ],
             "name": "llhttp",
-            "version": "9.4.4_1"
+            "version": "9.5.0"
           },
           {
             "licenses": [
@@ -4260,42 +4260,42 @@
               "MIT"
             ],
             "name": "nbytes",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
               "NA"
             ],
             "name": "node",
-            "version": "24.22.3"
+            "version": "24.23.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "node24",
-            "version": "24.22.3"
+            "version": "24.23.0_1"
           },
           {
             "licenses": [
               "NA"
             ],
             "name": "npm",
-            "version": "12.2.2"
+            "version": "12.2.3"
           },
           {
             "licenses": [
               "ART20"
             ],
             "name": "npm-node24",
-            "version": "12.2.2_1"
+            "version": "12.2.3"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -4338,7 +4338,7 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.1.1"
+            "version": "5.4.1"
           },
           {
             "licenses": [
@@ -4374,7 +4374,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [
@@ -4886,7 +4886,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           }
         ],
         "java": [],
@@ -4914,12 +4914,12 @@
           {
             "name": "@npmcli/arborist",
             "purl": "",
-            "version": "10.0.4"
+            "version": "10.0.5"
           },
           {
             "name": "@npmcli/config",
             "purl": "",
-            "version": "11.2.0"
+            "version": "11.2.1"
           },
           {
             "name": "@npmcli/fs",
@@ -5239,17 +5239,17 @@
           {
             "name": "libnpmdiff",
             "purl": "",
-            "version": "9.0.4"
+            "version": "9.0.5"
           },
           {
             "name": "libnpmexec",
             "purl": "",
-            "version": "11.0.5"
+            "version": "11.0.6"
           },
           {
             "name": "libnpmfund",
             "purl": "",
-            "version": "8.0.4"
+            "version": "8.0.5"
           },
           {
             "name": "libnpmorg",
@@ -5259,7 +5259,7 @@
           {
             "name": "libnpmpack",
             "purl": "",
-            "version": "10.0.4"
+            "version": "10.0.5"
           },
           {
             "name": "libnpmpublish",
@@ -5359,7 +5359,7 @@
           {
             "name": "npm",
             "purl": "",
-            "version": "12.2.2"
+            "version": "12.2.3"
           },
           {
             "name": "npm-audit-report",
@@ -5484,7 +5484,7 @@
           {
             "name": "read-cmd-shim",
             "purl": "",
-            "version": "7.0.0"
+            "version": "7.0.1"
           },
           {
             "name": "safer-buffer",
