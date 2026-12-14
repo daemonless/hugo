@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13T22:53:25Z",
+  "generated": "2026-12-14T16:36:06Z",
   "image": "hugo",
   "tags": {
     "latest": {
-      "app_version": "v0.172.2",
+      "app_version": "v0.172.3",
       "arch": "amd64",
-      "generated": "2026-12-13T11:24:58Z",
+      "generated": "2026-12-14T16:35:18Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -280,7 +280,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -468,14 +468,14 @@
               "NA"
             ],
             "name": "node",
-            "version": "24.22.3"
+            "version": "24.24.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "node24",
-            "version": "24.22.3"
+            "version": "24.24.0"
           },
           {
             "licenses": [
@@ -776,7 +776,7 @@
           {
             "name": "github.com/gohugoio/hugo",
             "purl": "",
-            "version": "v0.172.2-0.20261212162351-59a415c0330e+dirty"
+            "version": "v0.172.3-0.20261214142356-d01456ef2be4+dirty"
           },
           {
             "name": "github.com/gohugoio/hugo-goldmark-extensions/extras",
