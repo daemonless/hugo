@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-19T09:22:55Z",
+  "generated": "2026-12-19T09:53:24Z",
   "image": "hugo",
   "tags": {
     "latest": {
       "app_version": "v0.172.4",
       "arch": "amd64",
-      "generated": "2026-12-19T09:22:05Z",
+      "generated": "2026-12-19T09:43:51Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1865,7 +1865,7 @@
     "pkg": {
       "app_version": "0.167.0_5_1",
       "arch": "amd64",
-      "generated": "2026-12-11T17:25:53Z",
+      "generated": "2026-12-19T09:43:08Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2126,7 +2126,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -2140,7 +2140,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -2379,14 +2379,14 @@
               "NA"
             ],
             "name": "node",
-            "version": "24.22.3"
+            "version": "24.24.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "node24",
-            "version": "24.22.3"
+            "version": "24.24.0"
           },
           {
             "licenses": [
@@ -3752,7 +3752,7 @@
     "pkg-latest": {
       "app_version": "0.168.0_4_1",
       "arch": "amd64",
-      "generated": "2026-12-13T22:52:49Z",
+      "generated": "2026-12-19T09:51:05Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4013,21 +4013,21 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "corepack",
-            "version": "0.36.0"
+            "version": "0.37.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -4096,6 +4096,13 @@
           },
           {
             "licenses": [
+              "APACHE20"
+            ],
+            "name": "highway",
+            "version": "1.4.0"
+          },
+          {
+            "licenses": [
               "BSD-3-Clause",
               "Unicode-3.0"
             ],
@@ -4137,7 +4144,7 @@
               "APACHE20"
             ],
             "name": "lerc",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
@@ -4166,7 +4173,14 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libfmt",
+            "version": "12.1.0_1"
           },
           {
             "licenses": [
@@ -4243,10 +4257,25 @@
           },
           {
             "licenses": [
+              "APACHE20"
+            ],
+            "name": "lief",
+            "version": "0.17.6_1"
+          },
+          {
+            "licenses": [
               "MIT"
             ],
             "name": "llhttp",
             "version": "9.5.0"
+          },
+          {
+            "licenses": [
+              "APACHE20",
+              "GPLv2+"
+            ],
+            "name": "mbedtls3",
+            "version": "3.6.7"
           },
           {
             "licenses": [
@@ -4267,14 +4296,14 @@
               "NA"
             ],
             "name": "node",
-            "version": "24.23.0"
+            "version": "26.15.0"
           },
           {
             "licenses": [
               "MIT"
             ],
-            "name": "node24",
-            "version": "24.23.0_1"
+            "name": "node26",
+            "version": "26.15.0_1"
           },
           {
             "licenses": [
@@ -4287,7 +4316,7 @@
             "licenses": [
               "ART20"
             ],
-            "name": "npm-node24",
+            "name": "npm-node26",
             "version": "12.2.3"
           },
           {
@@ -4342,10 +4371,17 @@
           },
           {
             "licenses": [
+              "MIT"
+            ],
+            "name": "spdlog",
+            "version": "1.17.0_1"
+          },
+          {
+            "licenses": [
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1_1,1"
+            "version": "3.55.0,1"
           },
           {
             "licenses": [
@@ -5099,7 +5135,7 @@
           {
             "name": "corepack",
             "purl": "",
-            "version": "0.36.0"
+            "version": "0.37.0"
           },
           {
             "name": "cssesc",
@@ -5626,7 +5662,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 87,
+        "freebsd": 92,
         "go": 102,
         "java": 0,
         "node": 144,
@@ -5634,7 +5670,7 @@
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 334
+        "total": 339
       }
     }
   }
