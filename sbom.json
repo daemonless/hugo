@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14T16:36:06Z",
+  "generated": "2026-12-19T09:22:55Z",
   "image": "hugo",
   "tags": {
     "latest": {
-      "app_version": "v0.172.3",
+      "app_version": "v0.172.4",
       "arch": "amd64",
-      "generated": "2026-12-14T16:35:18Z",
+      "generated": "2026-12-19T09:22:05Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -606,7 +606,7 @@
           {
             "name": "github.com/bep/godartsass/v2",
             "purl": "",
-            "version": "v2.5.0"
+            "version": "v2.6.0"
           },
           {
             "name": "github.com/bep/golocales",
@@ -776,7 +776,7 @@
           {
             "name": "github.com/gohugoio/hugo",
             "purl": "",
-            "version": "v0.172.3-0.20261214142356-d01456ef2be4+dirty"
+            "version": "v0.172.4-0.20261218143721-b4adbf220adc+dirty"
           },
           {
             "name": "github.com/gohugoio/hugo-goldmark-extensions/extras",
@@ -1046,7 +1046,7 @@
           {
             "name": "google.golang.org/protobuf",
             "purl": "",
-            "version": "v1.36.11"
+            "version": "v1.36.12"
           },
           {
             "name": "software.sslmate.com/src/go-pkcs12",
@@ -1709,7 +1709,7 @@
           {
             "name": "sass",
             "purl": "",
-            "version": "1.109.0"
+            "version": "2.2.0"
           },
           {
             "name": "semver",
