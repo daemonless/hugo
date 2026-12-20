@@ -1,13 +1,17 @@
 #!/bin/sh
-# First start: a default site in /app, owned by bsd.
+# First start: seed a default site in /app if no Hugo config exists.
 set -e
 cd /app
 if [ ! -f "hugo.toml" ] && [ ! -f "config.toml" ] && [ ! -f "hugo.yaml" ]; then
+    existing=$(ls -A /app 2>/dev/null || true)
     echo "[hugo] No site configuration found. Initializing default site..."
     cp /defaults/hugo.yaml ./hugo.yaml
     mkdir -p layouts
     cp /defaults/layouts/index.html ./layouts/index.html
     if [ "$(id -u)" = 0 ]; then
-        chown -R bsd:bsd .
+        chown bsd:bsd ./hugo.yaml ./layouts ./layouts/index.html
+        case "$existing" in
+            ""|version) chown bsd:bsd . ;;
+        esac
     fi
 fi
