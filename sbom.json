@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-19T09:53:24Z",
+  "generated": "2026-12-23T17:17:53Z",
   "image": "hugo",
   "tags": {
     "latest": {
-      "app_version": "v0.172.4",
+      "app_version": "v0.173.0",
       "arch": "amd64",
-      "generated": "2026-12-19T09:43:51Z",
+      "generated": "2026-12-23T17:16:41Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -574,9 +574,9 @@
             "version": "v2.5.2"
           },
           {
-            "name": "github.com/alecthomas/chroma/v2",
+            "name": "github.com/alecthomas/chroma/v3",
             "purl": "",
-            "version": "v2.27.0"
+            "version": "v3.1.1"
           },
           {
             "name": "github.com/aymerick/douceur",
@@ -596,7 +596,7 @@
           {
             "name": "github.com/bep/gitmap",
             "purl": "",
-            "version": "v1.9.0"
+            "version": "v1.9.1"
           },
           {
             "name": "github.com/bep/goat",
@@ -642,6 +642,11 @@
             "name": "github.com/bep/mclib",
             "purl": "",
             "version": "v1.20401.20400"
+          },
+          {
+            "name": "github.com/bep/myminify",
+            "purl": "",
+            "version": "v0.3.0"
           },
           {
             "name": "github.com/bep/overlayfs",
@@ -696,7 +701,7 @@
           {
             "name": "github.com/dlclark/regexp2/v2",
             "purl": "",
-            "version": "v2.2.1"
+            "version": "v2.10.1"
           },
           {
             "name": "github.com/evanw/esbuild",
@@ -721,7 +726,7 @@
           {
             "name": "github.com/getkin/kin-openapi",
             "purl": "",
-            "version": "v0.153.0"
+            "version": "v0.154.0"
           },
           {
             "name": "github.com/go-openapi/jsonpointer",
@@ -776,7 +781,7 @@
           {
             "name": "github.com/gohugoio/hugo",
             "purl": "",
-            "version": "v0.172.4-0.20261218143721-b4adbf220adc+dirty"
+            "version": "v0.172.5-0.20261222151027-25edd77351ed+dirty"
           },
           {
             "name": "github.com/gohugoio/hugo-goldmark-extensions/extras",
@@ -981,7 +986,7 @@
           {
             "name": "github.com/yuin/goldmark",
             "purl": "",
-            "version": "v1.8.7"
+            "version": "v1.8.8"
           },
           {
             "name": "github.com/yuin/goldmark-emoji",
@@ -1006,22 +1011,22 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.59.0"
+            "version": "v0.61.0"
           },
           {
             "name": "golang.org/x/image",
             "purl": "",
-            "version": "v0.48.0"
+            "version": "v0.49.0"
           },
           {
             "name": "golang.org/x/mod",
             "purl": "",
-            "version": "v0.43.0"
+            "version": "v0.44.0"
           },
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.63.0"
+            "version": "v0.65.0"
           },
           {
             "name": "golang.org/x/sync",
@@ -1031,17 +1036,17 @@
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.50.0"
+            "version": "v0.51.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.44.0"
+            "version": "v0.45.0"
           },
           {
             "name": "golang.org/x/tools",
             "purl": "",
-            "version": "v0.53.0"
+            "version": "v0.54.0"
           },
           {
             "name": "google.golang.org/protobuf",
@@ -1709,7 +1714,7 @@
           {
             "name": "sass",
             "purl": "",
-            "version": "2.2.0"
+            "version": "2.3.0"
           },
           {
             "name": "semver",
@@ -1852,20 +1857,20 @@
       "summary": {
         "dotnet": 0,
         "freebsd": 77,
-        "go": 100,
+        "go": 101,
         "java": 0,
         "node": 155,
         "php": 0,
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 333
+        "total": 334
       }
     },
     "pkg": {
       "app_version": "0.167.0_5_1",
       "arch": "amd64",
-      "generated": "2026-12-19T09:43:08Z",
+      "generated": "2026-12-23T17:17:05Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3752,7 +3757,7 @@
     "pkg-latest": {
       "app_version": "0.168.0_4_1",
       "arch": "amd64",
-      "generated": "2026-12-19T09:51:05Z",
+      "generated": "2026-12-23T17:16:21Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4063,7 +4068,7 @@
               "GPLv2"
             ],
             "name": "git-tiny",
-            "version": "2.56.1_1"
+            "version": "2.98.0"
           },
           {
             "licenses": [
@@ -4296,14 +4301,14 @@
               "NA"
             ],
             "name": "node",
-            "version": "26.15.0"
+            "version": "26.15.1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "node26",
-            "version": "26.15.0_1"
+            "version": "26.15.1_1"
           },
           {
             "licenses": [
@@ -4367,7 +4372,7 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.4.1"
+            "version": "5.5.0"
           },
           {
             "licenses": [
