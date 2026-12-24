@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-23T17:17:53Z",
+  "generated": "2026-12-24T14:55:13Z",
   "image": "hugo",
   "tags": {
     "latest": {
-      "app_version": "v0.173.0",
+      "app_version": "v0.173.1",
       "arch": "amd64",
-      "generated": "2026-12-23T17:16:41Z",
+      "generated": "2026-12-24T14:54:15Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -646,7 +646,7 @@
           {
             "name": "github.com/bep/myminify",
             "purl": "",
-            "version": "v0.3.0"
+            "version": "v0.3.1"
           },
           {
             "name": "github.com/bep/overlayfs",
@@ -781,7 +781,7 @@
           {
             "name": "github.com/gohugoio/hugo",
             "purl": "",
-            "version": "v0.172.5-0.20261222151027-25edd77351ed+dirty"
+            "version": "v0.173.1-0.20261224130430-854946429e61+dirty"
           },
           {
             "name": "github.com/gohugoio/hugo-goldmark-extensions/extras",
